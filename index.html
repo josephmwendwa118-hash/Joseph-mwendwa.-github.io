@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Joseph Mwendwa, Computer Security and Forensics student at JOOUST, Bondo, Siaya County, Kenya.">
+  <title>Joseph Mwendwa | Computer Security &amp; Forensics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo" aria-label="Joseph Mwendwa - home">
+      <span class="logo-bracket">&lt;</span>JM<span class="logo-bracket">/&gt;</span>
+    </a>
+    <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#skills" class="nav-link">Focus</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle light and dark theme" title="Toggle theme">
+        <span id="theme-icon">&#9790;</span>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow"><span class="dot"></span> Available for learning &amp; collaboration</p>
+          <h1>Hi, I'm <span class="accent">Joseph Mwendwa</span></h1>
+          <p class="typing-line">
+            <span class="prompt">$</span> <span id="typed" aria-live="off"></span><span class="cursor">|</span>
+          </p>
+          <p class="lead">
+            A second-year Computer Security and Forensics student at JOOUST, passionate about
+            networks, cyber defence and uncovering the story hidden in digital evidence.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <a href="#about" class="btn btn-ghost">Learn more</a>
+          </div>
+          <ul class="hero-meta">
+            <li><span class="meta-icon">&#9679;</span> Bondo Sub-County, Siaya County</li>
+            <li><span class="meta-icon">&#9679;</span> JOOUST, Kenya</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo reveal">
+          <div class="photo-frame">
+            <img src="images/portrait-cap.jpg" alt="Portrait of Joseph Mwendwa" loading="eager">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+          </div>
+          <div class="badge badge-1">&#128274; Cyber Security</div>
+          <div class="badge badge-2">&#128269; Forensics</div>
+          <div class="badge badge-3">&#127760; Networking</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about section">&#8595;</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">01.</span> About me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              My name is <strong>Joseph Mwendwa</strong>. I am a second-year student pursuing a
+              <strong>Bachelor's degree in Computer Security and Forensics</strong> at
+              <strong>Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</strong>.
+            </p>
+            <p>
+              I live in <strong>Bondo Sub-County, Siaya County</strong>. I enjoy understanding how
+              networks talk to each other, how they get attacked, and how they can be protected
+              and investigated.
+            </p>
+            <p>
+              Beyond the classroom, I have taken part in <strong>cyber security summits</strong> and an
+              <strong>ICT summit</strong> in Siaya and Kisumu, and I have earned a Cisco certificate in
+              <strong>Introduction to Networking</strong>.
+            </p>
+            <div class="stat-row">
+              <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Year of study</span></div>
+              <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Counties: summits</span></div>
+              <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Cisco certificate</span></div>
+            </div>
+          </div>
+
+          <aside class="terminal reveal" aria-label="Profile summary">
+            <div class="terminal-bar">
+              <span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span>
+              <span class="t-title">profile.sh</span>
+            </div>
+            <pre class="terminal-body"><span class="c-g">joseph@jooust</span>:<span class="c-b">~</span>$ whoami
+Joseph Mwendwa
+
+<span class="c-g">joseph@jooust</span>:<span class="c-b">~</span>$ cat details.txt
+Course   : BSc Computer Security
+           and Forensics
+Year     : 2
+School   : JOOUST
+Location : Bondo, Siaya
+Cert     : Cisco - Intro to
+           Networking
+
+<span class="c-g">joseph@jooust</span>:<span class="c-b">~</span>$ <span class="blink">_</span></pre>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">02.</span> Education &amp; certification</h2>
+        <div class="edu-grid">
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <span class="tag">Currently</span>
+                <h3>BSc. Computer Security &amp; Forensics</h3>
+                <p class="muted">Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</p>
+                <p>Second-year student building a foundation in securing systems, protecting networks and investigating digital incidents.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <span class="tag">Certificate</span>
+                <h3>Introduction to Networking</h3>
+                <p class="muted">Cisco</p>
+                <p>Covers how devices connect and communicate: switches, routers, wireless access points, firewalls and the internet edge.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="campus reveal">
+            <img src="images/jooust-admin-block.jpg" alt="JOOUST Administration Block" loading="lazy" data-lightbox>
+            <figcaption>JOOUST Administration Block</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOCUS / SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">03.</span> Areas of focus</h2>
+        <div class="cards-grid">
+          <article class="card feature reveal">
+            <div class="feature-icon">&#128737;</div>
+            <h3>Cyber Security</h3>
+            <p>Learning to defend systems and data: threats, vulnerabilities, safe practices and security awareness.</p>
+            <ul class="chips"><li>Threat awareness</li><li>Security basics</li><li>Safe practices</li></ul>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature-icon">&#128270;</div>
+            <h3>Digital Forensics</h3>
+            <p>Studying how digital evidence is identified, preserved and analysed after an incident.</p>
+            <ul class="chips"><li>Evidence handling</li><li>Investigation</li><li>Incident analysis</li></ul>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature-icon">&#127760;</div>
+            <h3>Networking</h3>
+            <p>Cisco-certified foundation in networking: LANs, switching, wireless, firewalls and connectivity.</p>
+            <ul class="chips"><li>LAN &amp; WAN</li><li>Switches &amp; routers</li><li>Wi-Fi</li></ul>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature-icon">&#128187;</div>
+            <h3>ICT &amp; Community</h3>
+            <p>Active in ICT and cyber security events, learning from industry and fellow students.</p>
+            <ul class="chips"><li>Summits</li><li>Networking events</li><li>Teamwork</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">04.</span> Achievements &amp; events</h2>
+        <div class="ach-grid">
+          <div class="ach-list">
+            <div class="ach reveal">
+              <div class="ach-icon">&#127942;</div>
+              <div>
+                <h3>Cisco: Introduction to Networking</h3>
+                <p>Earned a certificate in networking fundamentals from Cisco.</p>
+              </div>
+            </div>
+            <div class="ach reveal">
+              <div class="ach-icon">&#128273;</div>
+              <div>
+                <h3>Cyber Security Summits</h3>
+                <p>Participated in cyber security summits, gaining exposure to current threats, defence strategies and industry voices.</p>
+              </div>
+            </div>
+            <div class="ach reveal">
+              <div class="ach-icon">&#128225;</div>
+              <div>
+                <h3>ICT Summit: Siaya &amp; Kisumu</h3>
+                <p>Took part in ICT events in Siaya and Kisumu, connecting with professionals and students in the tech community.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="diagram-stack">
+            <figure class="diagram reveal">
+              <img src="images/cisco-topology.jpg" alt="Cisco network topology diagram" loading="lazy" data-lightbox>
+              <figcaption>Network topology study</figcaption>
+            </figure>
+            <figure class="diagram reveal">
+              <img src="images/cisco-setup.jpg" alt="Cisco network setup diagram" loading="lazy" data-lightbox>
+              <figcaption>Network setup study</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">05.</span> Gallery</h2>
+        <p class="section-sub reveal">Moments from campus life and events. Tap any photo to enlarge it.</p>
+        <div class="gallery">
+          <figure class="g-item tall reveal"><img src="images/portrait-hat.jpg" alt="Joseph standing by a van outdoors" loading="lazy" data-lightbox><figcaption>Off-campus</figcaption></figure>
+          <figure class="g-item reveal"><img src="images/summit-event.jpg" alt="Delegates seated at a summit event" loading="lazy" data-lightbox><figcaption>Summit event</figcaption></figure>
+          <figure class="g-item reveal"><img src="images/office-team.jpg" alt="Team gathered in an office" loading="lazy" data-lightbox><figcaption>With the team</figcaption></figure>
+          <figure class="g-item tall reveal"><img src="images/campus-moment.jpg" alt="Joseph seated on a wall on campus" loading="lazy" data-lightbox><figcaption>On campus</figcaption></figure>
+          <figure class="g-item tall reveal"><img src="images/portrait-cap.jpg" alt="Joseph walking on campus in a cap" loading="lazy" data-lightbox><figcaption>Campus walk</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="num">06.</span> Get in touch</h2>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="lead">I'm open to opportunities, internships, study groups and conversations about security and networking. Reach out any time.</p>
+
+            <a class="contact-card" href="mailto:josephmwendwa118@gmail.com">
+              <span class="c-icon">&#9993;</span>
+              <span><small>Email</small><strong>josephmwendwa118@gmail.com</strong></span>
+            </a>
+            <a class="contact-card" href="tel:+254723920811">
+              <span class="c-icon">&#9742;</span>
+              <span><small>Phone</small><strong>0723 920 811</strong></span>
+            </a>
+            <div class="contact-card static">
+              <span class="c-icon">&#128205;</span>
+              <span><small>Location</small><strong>Bondo Sub-County, Siaya County</strong></span>
+            </div>
+            <button class="btn btn-ghost" id="copy-email" type="button">Copy email address</button>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <label for="cf-name">Your name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Jane Doe" required>
+            <span class="error" data-for="cf-name"></span>
+
+            <label for="cf-email">Your email</label>
+            <input type="email" id="cf-email" name="email" placeholder="jane@example.com" required>
+            <span class="error" data-for="cf-email"></span>
+
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <span class="error" data-for="cf-msg"></span>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-note" id="form-note">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Joseph Mwendwa. All rights reserved.</p>
+      <p class="muted">Built with HTML, CSS &amp; JavaScript. Works offline.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" aria-label="Back to top">&#8593;</button>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lb-close" id="lb-close" aria-label="Close image">&times;</button>
+    <img id="lb-img" src="" alt="">
+    <p id="lb-cap" class="lb-cap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
